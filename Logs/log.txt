@@ -1,0 +1,468 @@
+﻿[INFO] 2026-01-03 16:03:06 - Request 1012 approved by CBAMTeam user 3
+[ERROR] 2026-01-03 16:03:06 - Error executing stored procedure GetSmtpCredentials
+Exception: A task was canceled.
+Stack Trace:    at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 99
+[ERROR] 2026-01-03 16:03:07 - Error fetching SMTP credentials from database
+Exception: Cannot access a disposed context instance. A common cause of this error is disposing a context instance that was resolved from dependency injection and then later trying to use the same context instance elsewhere in your application. This may occur if you are calling 'Dispose' on the context instance, or wrapping it in a using statement. If you are using dependency injection, you should let the dependency injection container take care of disposing context instances.
+Object name: 'CBAMDbContext'.
+Stack Trace:    at Microsoft.EntityFrameworkCore.DbContext.CheckDisposed()
+   at Microsoft.EntityFrameworkCore.DbContext.get_Database()
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 126
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 179
+[INFO] 2026-01-03 16:03:12 - Email sent successfully to ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:03:25 - User logged in successfully: ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:03:27 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 16:03:28 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[ERROR] 2026-01-03 16:05:05 - Failed to send email to ratneshsh978@gmail.com
+Exception: Operation timed out after 120000 milliseconds
+Stack Trace:    at MailKit.Net.NetworkStream.ReadAsync(Byte[] buffer, Int32 offset, Int32 count, CancellationToken cancellationToken)
+   at MailKit.Net.Smtp.SmtpStream.ReadAheadAsync(CancellationToken cancellationToken)
+   at MailKit.Net.Smtp.SmtpStream.ReadResponseAsync(CancellationToken cancellationToken)
+   at MailKit.Net.Smtp.SmtpClient.PostConnectAsync(Stream stream, String host, Int32 port, SecureSocketOptions options, Boolean starttls, CancellationToken cancellationToken)
+   at MailKit.Net.Smtp.SmtpClient.ConnectAsync(String host, Int32 port, SecureSocketOptions options, CancellationToken cancellationToken)
+   at CABM_Indianregistry_API.Services.EmailService.SendEmailAsync(String toEmail, String toName, String subject, String body) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 252
+[WARNING] 2026-01-03 16:09:23 - User not found for email: importer@cbam.gov.in
+[WARNING] 2026-01-03 16:09:28 - BCrypt verification failed. Hash starts with: $2a$11$zsNzSQ1YTYBnVQaBvyxUOuX
+[WARNING] 2026-01-03 16:09:28 - Invalid password for email: ratneshsh978@gmail.com. Hash in DB: $2a$11$zsNzSQ1YTYBnV...
+[INFO] 2026-01-03 16:20:15 - OTP generated for ratneshsh978@gmail.com: 543430
+[ERROR] 2026-01-03 16:22:16 - Failed to send email to ratneshsh978@gmail.com
+Exception: Operation timed out after 120000 milliseconds
+Stack Trace:    at MailKit.Net.NetworkStream.ReadAsync(Byte[] buffer, Int32 offset, Int32 count, CancellationToken cancellationToken)
+   at MailKit.Net.Smtp.SmtpStream.ReadAheadAsync(CancellationToken cancellationToken)
+   at MailKit.Net.Smtp.SmtpStream.ReadResponseAsync(CancellationToken cancellationToken)
+   at MailKit.Net.Smtp.SmtpClient.PostConnectAsync(Stream stream, String host, Int32 port, SecureSocketOptions options, Boolean starttls, CancellationToken cancellationToken)
+   at MailKit.Net.Smtp.SmtpClient.ConnectAsync(String host, Int32 port, SecureSocketOptions options, CancellationToken cancellationToken)
+   at CABM_Indianregistry_API.Services.EmailService.SendEmailAsync(String toEmail, String toName, String subject, String body) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 252
+[INFO] 2026-01-03 16:27:01 - OTP generated for ratneshsh978@gmail.com: 360823
+[INFO] 2026-01-03 16:27:32 - OTP generated for ratneshsh978@gmail.com: 452563
+[INFO] 2026-01-03 16:27:33 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[INFO] 2026-01-03 16:27:51 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:27:51 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:27:52 - Email sent successfully to ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:34:09 - User logged in successfully: ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:37:05 - Sending request notification email to 2 CBAM team member(s) for request type: SupplierData
+[INFO] 2026-01-03 16:37:05 - Sending request notification email to CBAM team member: rome0978uiui@gmail.com (ID: 3)
+[INFO] 2026-01-03 16:37:05 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[INFO] 2026-01-03 16:37:24 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:37:24 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:37:25 - Email sent successfully to rome0978uiui@gmail.com
+[INFO] 2026-01-03 16:37:25 - Sending request notification email to CBAM team member: selukar.chetan8@gmail.com (ID: 2006)
+[INFO] 2026-01-03 16:37:26 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[INFO] 2026-01-03 16:37:35 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:37:35 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:37:36 - Email sent successfully to selukar.chetan8@gmail.com
+[INFO] 2026-01-03 16:37:36 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[INFO] 2026-01-03 16:37:48 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:37:49 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:37:50 - Email sent successfully to ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:37:50 - Request created: 1013 by importer 1
+[INFO] 2026-01-03 16:41:06 - User logged in successfully: rome0978uiui@gmail.com
+[INFO] 2026-01-03 16:41:17 - Request 1013 approved by CBAMTeam user 3
+[ERROR] 2026-01-03 16:41:18 - Error fetching SMTP credentials from database
+Exception: Cannot access a disposed context instance. A common cause of this error is disposing a context instance that was resolved from dependency injection and then later trying to use the same context instance elsewhere in your application. This may occur if you are calling 'Dispose' on the context instance, or wrapping it in a using statement. If you are using dependency injection, you should let the dependency injection container take care of disposing context instances.
+Object name: 'CBAMDbContext'.
+Stack Trace:    at Microsoft.EntityFrameworkCore.DbContext.CheckDisposed()
+   at Microsoft.EntityFrameworkCore.DbContext.get_Database()
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 22
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[INFO] 2026-01-03 16:41:18 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[INFO] 2026-01-03 16:41:18 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:41:21 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:41:21 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:41:23 - Email sent successfully to ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:41:25 - User logged in successfully: ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:41:30 - Returning SupplierDetailsDto for supplier 1 with CBAMCompliant = True
+[INFO] 2026-01-03 16:41:37 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:41:38 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:41:39 - Email sent successfully to supplier@cbam.gov.in
+[INFO] 2026-01-03 16:41:50 - User logged in successfully: ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:41:51 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 16:41:51 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 16:41:53 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[WARNING] 2026-01-03 16:41:55 - Duplicate importer data request attempt by supplier 4 for importer 1
+[WARNING] 2026-01-03 16:42:03 - Duplicate importer data request attempt by supplier 4 for importer 1
+[WARNING] 2026-01-03 16:42:10 - Duplicate importer data request attempt by supplier 4 for importer 1
+[INFO] 2026-01-03 16:42:20 - Sending request email to 2 CBAM team member(s) for request ID: 1014
+[INFO] 2026-01-03 16:42:20 - Sending request email to CBAM team member: rome0978uiui@gmail.com (ID: 3)
+[INFO] 2026-01-03 16:42:20 - Sending request email to CBAM team member: selukar.chetan8@gmail.com (ID: 2006)
+[INFO] 2026-01-03 16:42:20 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[INFO] 2026-01-03 16:42:21 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[ERROR] 2026-01-03 16:42:21 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[ERROR] 2026-01-03 16:42:21 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[ERROR] 2026-01-03 16:42:22 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[ERROR] 2026-01-03 16:42:22 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[INFO] 2026-01-03 16:42:22 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:42:22 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:42:24 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:42:24 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:42:24 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:42:24 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:42:26 - Email sent successfully to selukar.chetan8@gmail.com
+[INFO] 2026-01-03 16:42:26 - Email sent successfully to ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:42:33 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:42:33 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:42:34 - Email sent successfully to rome0978uiui@gmail.com
+[INFO] 2026-01-03 16:42:39 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:42:39 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:42:40 - Email sent successfully to ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:42:40 - Importer data request created successfully. Request ID: 1014
+[INFO] 2026-01-03 16:42:41 - Supplier 4 - Found 1 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 16:42:51 - User logged in successfully: rome0978uiui@gmail.com
+[ERROR] 2026-01-03 16:42:56 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[ERROR] 2026-01-03 16:42:57 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[INFO] 2026-01-03 16:42:57 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:42:57 - Request 1014 approved by CBAMTeam user 3
+[ERROR] 2026-01-03 16:42:57 - Error executing stored procedure GetSmtpCredentials
+Exception: Invalid operation. The connection is closed.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[ERROR] 2026-01-03 16:42:57 - Error fetching SMTP credentials from database
+Exception: Invalid operation. The connection is closed.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[INFO] 2026-01-03 16:42:57 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:42:59 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:42:59 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:42:59 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:43:00 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:43:01 - Email sent successfully to ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:43:02 - Email sent successfully to ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:43:03 - User logged in successfully: ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:43:03 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 16:43:03 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 16:43:06 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[WARNING] 2026-01-03 16:43:08 - Duplicate importer data request attempt by supplier 4 for importer 1
+[INFO] 2026-01-03 16:44:39 - Sending request email to 2 CBAM team member(s) for request ID: 1015
+[INFO] 2026-01-03 16:44:39 - Sending request email to CBAM team member: rome0978uiui@gmail.com (ID: 3)
+[INFO] 2026-01-03 16:44:39 - Sending request email to CBAM team member: selukar.chetan8@gmail.com (ID: 2006)
+[ERROR] 2026-01-03 16:44:39 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[ERROR] 2026-01-03 16:44:39 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[INFO] 2026-01-03 16:44:39 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[ERROR] 2026-01-03 16:44:40 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[ERROR] 2026-01-03 16:44:40 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[ERROR] 2026-01-03 16:44:40 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[INFO] 2026-01-03 16:44:40 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:44:40 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[ERROR] 2026-01-03 16:44:41 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[INFO] 2026-01-03 16:44:41 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:44:42 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:44:42 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:44:42 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:44:43 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:44:43 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:44:43 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:44:44 - Email sent successfully to ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:44:44 - Email sent successfully to selukar.chetan8@gmail.com
+[INFO] 2026-01-03 16:44:45 - Email sent successfully to ratneshs@kruvedinfotech.com
+[INFO] 2026-01-03 16:45:04 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:45:04 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:45:05 - Email sent successfully to rome0978uiui@gmail.com
+[INFO] 2026-01-03 16:45:05 - Importer data request created successfully. Request ID: 1015
+[INFO] 2026-01-03 16:45:05 - Supplier 4 - Found 1 pending importers out of 2 total ImporterData requests
+[INFO] 2026-01-03 16:45:25 - Supplier 4 - Found 1 pending importers out of 2 total ImporterData requests
+[INFO] 2026-01-03 16:45:28 - Supplier 4 - Found 1 pending importers out of 2 total ImporterData requests
+[INFO] 2026-01-03 16:45:52 - Supplier 4 - Found 1 pending importers out of 2 total ImporterData requests
+[INFO] 2026-01-03 16:46:34 - Supplier 4 - Found 1 pending importers out of 2 total ImporterData requests
+[WARNING] 2026-01-03 16:46:36 - Duplicate importer data request attempt by supplier 4 for importer 1
+[INFO] 2026-01-03 16:47:03 - Supplier 4 - Found 0 pending importers out of 0 total ImporterData requests
+[INFO] 2026-01-03 16:47:05 - Sending request email to 2 CBAM team member(s) for request ID: 1016
+[INFO] 2026-01-03 16:47:05 - Sending request email to CBAM team member: rome0978uiui@gmail.com (ID: 3)
+[INFO] 2026-01-03 16:47:05 - Sending request email to CBAM team member: selukar.chetan8@gmail.com (ID: 2006)
+[ERROR] 2026-01-03 16:47:05 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[ERROR] 2026-01-03 16:47:05 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[ERROR] 2026-01-03 16:47:05 - Error executing stored procedure GetSmtpCredentials
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+[ERROR] 2026-01-03 16:47:06 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[INFO] 2026-01-03 16:47:06 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[ERROR] 2026-01-03 16:47:06 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[ERROR] 2026-01-03 16:47:06 - Error fetching SMTP credentials from database
+Exception: The connection does not support MultipleActiveResultSets.
+Stack Trace:    at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 109
+   at CABM_Indianregistry_API.Services.StoredProcedureService.ExecuteStoredProcedureAsync(String procedureName, SqlParameter[] parameters) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\StoredProcedureService.cs:line 140
+   at CABM_Indianregistry_API.Services.EmailService.GetSmtpCredentialsAsync() in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\EmailService.cs:line 180
+[INFO] 2026-01-03 16:47:07 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:47:07 - Attempting to connect to SMTP server: smtp.gmail.com:587
+[INFO] 2026-01-03 16:47:09 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:47:09 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:47:09 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:47:09 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:47:09 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:47:10 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:47:11 - Email sent successfully to ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:47:11 - Email sent successfully to ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:47:11 - Email sent successfully to selukar.chetan8@gmail.com
+[INFO] 2026-01-03 16:47:29 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:47:29 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:47:30 - Email sent successfully to rome0978uiui@gmail.com
+[INFO] 2026-01-03 16:47:30 - Importer data request created successfully. Request ID: 1016
+[INFO] 2026-01-03 16:47:30 - Supplier 4 - Found 1 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 16:47:41 - User logged in successfully: rome0978uiui@gmail.com
+[INFO] 2026-01-03 16:47:47 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[ERROR] 2026-01-03 16:47:47 - Error approving request 1016
+Exception: An error occurred while saving the entity changes. See the inner exception for details.
+Stack Trace:    at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at CABM_Indianregistry_API.Services.RequestService.ApproveRequestAsync(Int32 requestId, Int32 userId, String role, Boolean approved, String message) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\RequestService.cs:line 469
+[INFO] 2026-01-03 16:47:53 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[ERROR] 2026-01-03 16:47:53 - Error approving request 1016
+Exception: An error occurred while saving the entity changes. See the inner exception for details.
+Stack Trace:    at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at CABM_Indianregistry_API.Services.RequestService.ApproveRequestAsync(Int32 requestId, Int32 userId, String role, Boolean approved, String message) in D:\Indian_CBAM_Registry_Repo\India-CBAM-Repository-API\Services\RequestService.cs:line 469
+[INFO] 2026-01-03 16:47:55 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:47:55 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:47:56 - Email sent successfully to ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:48:01 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:48:01 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:48:02 - Email sent successfully to ratneshsh978@gmail.com
+[INFO] 2026-01-03 16:49:54 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[INFO] 2026-01-03 16:49:55 - Request 1016 approved by CBAMTeam user 3
+[INFO] 2026-01-03 16:49:55 - Attempting to connect to SMTP server: smtp.hostinger.com:465
+[INFO] 2026-01-03 16:50:05 - User logged in successfully: ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:50:06 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 16:50:06 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 16:50:09 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 16:50:09 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:50:09 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:50:11 - Email sent successfully to ratneshsh978@gmail.com
+[WARNING] 2026-01-03 16:50:11 - Duplicate importer data request attempt by supplier 4 for importer 1
+[INFO] 2026-01-03 16:50:12 - SMTP connection established. Authenticating...
+[INFO] 2026-01-03 16:50:12 - SMTP authentication successful. Sending email...
+[INFO] 2026-01-03 16:50:13 - Email sent successfully to ratneshsh0978@gmail.com
+[INFO] 2026-01-03 16:51:55 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 16:54:09 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[WARNING] 2026-01-03 16:54:12 - Duplicate importer data request attempt by supplier 4 for importer 1
+[INFO] 2026-01-03 16:54:43 - User logged in successfully: rome0978uiui@gmail.com
+[INFO] 2026-01-03 17:32:11 - User logged in successfully: ratneshsh978@gmail.com
+[INFO] 2026-01-03 17:32:25 - User logged in successfully: ratneshsh0978@gmail.com
+[INFO] 2026-01-03 17:32:25 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 17:32:26 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 17:32:29 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[WARNING] 2026-01-03 17:32:32 - Duplicate importer data request attempt by supplier 4 for importer 1
+[INFO] 2026-01-03 17:34:31 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 17:34:53 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 17:36:15 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 17:37:59 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 17:38:02 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 17:38:04 - Supplier 4 - Found 0 pending importers out of 1 total ImporterData requests
+[INFO] 2026-01-03 18:19:15 - Returning SupplierDetailsDto for supplier 4 with CBAMCompliant = True
+[INFO] 2026-01-03 18:19:25 - User logged in successfully: rome0978uiui@gmail.com
