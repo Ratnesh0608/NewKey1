@@ -1,0 +1,41 @@
+CHANGES SUMMARY - CC-314
+========================
+
+PROJECT: Add Two Numbers Program (C#)
+
+FILES CREATED:
+1. Program.cs
+   - Created a C# console application that adds two numbers
+   - Implements user input for two numbers
+   - Validates input using TryParse
+   - Displays the sum of the two numbers
+   - Includes error handling for invalid input
+   - Uses double data type to support decimal numbers
+
+2. AddTwoNumbers.csproj
+   - Created .NET 6.0 project file
+   - Configured as executable console application
+   - Set root namespace to AddTwoNumbers
+
+FEATURES IMPLEMENTED:
+- Interactive console program that prompts user for two numbers
+- Input validation to ensure valid numeric input
+- Support for both integer and decimal numbers
+- Clear output formatting showing the addition operation
+- Error handling for invalid input
+- User-friendly interface with clear prompts and messages
+
+TECHNICAL DETAILS:
+- Language: C#
+- Framework: .NET 6.0
+- Application Type: Console Application
+- Input Method: Console.ReadLine()
+- Output Method: Console.WriteLine()
+- Data Type: double (supports integers and decimals)
+
+WORK COMPLETED:
+- Full implementation of the add two numbers program
+- Project structure setup with .csproj file
+- Input validation and error handling
+- User-friendly console interface
+- Ready to compile and run
